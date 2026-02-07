@@ -1,0 +1,59 @@
+body{
+    background: rgb(68, 66, 66) !important;
+    padding: 10%;
+    
+}
+.table{
+    background: rgb(66, 4, 73);
+    height: 100%;
+    border-radius: 50px;
+    padding: 20px;
+
+}
+.form-group .form-control{
+    height: 50px;
+    border-radius: 20px;
+}
+.form-group .form-control:focus{
+    box-shadow: 2px 2px 10px bisque;
+}
+h1{
+    letter-spacing: 10px;
+}
+.para{
+    font-size: 25px;
+}
+.tablebutton{
+    width: 180px;
+    font-size: 30px;
+    background: palevioletred;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    margin-left: 40%;
+    margin-top: 20px;
+    transition: 0.5s;
+}
+.tablebutton:hover{
+    transform: scale(0.9);
+}
+.tablebutton:focus{
+    outline: none;
+    box-shadow:1px 1px 12px black;
+    
+}
+#result {
+    font-size: 24px; /* yahan number badha kar aur chhota kar sakte ho */
+    font-weight: bold; /* optional, bold font */
+    letter-spacing: 5px;
+    box-shadow: 1px 1px 10px rgb(0, 0, 0);
+    border-radius: 30px;
+    width: 500px;
+    margin-left: 25%;
+}
+body{
+    font-family: 'Montserrat'!important;
+}
+h1,h2,h3,h4,h5{
+    font-weight: bold !important;
+}
